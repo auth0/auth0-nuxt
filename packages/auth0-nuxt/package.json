@@ -1,6 +1,6 @@
 {
   "name": "@auth0/auth0-nuxt",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "Auth0 Authentication SDK for Nuxt Applications on JavaScript runtimes",
   "author": "Auth0",
   "license": "MIT",
@@ -8,7 +8,7 @@
   "scripts": {
     "prebuild": "nuxt-module-build prepare",
     "build": "nuxt-module-build build",
-    "build:watch": "tsup --watch",
+    "typecheck": "nuxt typecheck",
     "clean": "rm -rf ./dist",
     "lint": "eslint \"./**/*.ts*\"",
     "test": "npm run test:unit && npm run test:e2e",
@@ -53,13 +53,13 @@
     "nuxt": "^4.4.2",
     "playwright": "^1.53.2",
     "playwright-core": "^1.53.2",
-    "tsup": "^8.4.0",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.24.0",
-    "vitest": "^4.0.2"
+    "vitest": "^4.0.2",
+    "vue-tsc": "^3.3.14"
   },
   "dependencies": {
-    "@auth0/auth0-server-js": "^1.2.0",
+    "@auth0/auth0-server-js": "^1.17.0",
     "h3": "^1.15.5"
   },
   "files": [
