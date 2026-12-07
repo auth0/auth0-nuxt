@@ -11,6 +11,7 @@ The Auth0 Nuxt SDK is a library for implementing user authentication in Nuxt app
 
 ## Documentation
 
+- [Integration guide](https://github.com/auth0/auth0-nuxt/blob/main/packages/auth0-nuxt/INTEGRATION.md) - common mistakes, troubleshooting, and guides for route protection, session stores and recipes. Start here if you are an AI coding agent.
 - [Examples](https://github.com/auth0/auth0-nuxt/blob/main/packages/auth0-nuxt/EXAMPLES.md) - examples for your different use cases.
 - [Docs Site](https://auth0.com/docs) - explore our docs site and learn more about Auth0.
 

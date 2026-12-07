@@ -64,7 +64,10 @@
   },
   "files": [
     "dist",
-    "assets"
+    "assets",
+    "guides",
+    "INTEGRATION.md",
+    "EXAMPLES.md"
   ],
   "publishConfig": {
     "access": "public"
