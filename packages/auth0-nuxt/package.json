@@ -50,7 +50,7 @@
     "eslint": "^9.35.0",
     "happy-dom": "^20.0.11",
     "nock": "^14.0.5",
-    "nuxt": "^4.4.2",
+    "nuxt": "^4.7.1",
     "playwright": "^1.53.2",
     "playwright-core": "^1.53.2",
     "typescript": "~5.9.3",
