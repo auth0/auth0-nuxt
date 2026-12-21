@@ -172,6 +172,12 @@ export default defineNuxtConfig({
 });
 ```
 
+The Nitro `redis` driver needs the `ioredis` package, which is not installed for you. Install it alongside the configuration above, otherwise the build fails with `Cannot find package 'ioredis'`:
+
+```bash
+npm install ioredis
+```
+
 ### Customizing State and Transaction Identifiers
 
 By default, the SDK uses predefined identifiers for storing state and transaction data in cookies during the authentication flow. If you need to customize these identifiers (for example, to avoid conflicts with other cookies or to meet specific naming requirements), you can configure them in your `nuxt.config.ts`:
